@@ -21,7 +21,7 @@ Curious soul, occasional overthinker, and full-time coffee dependent ☕. Always
 
 **Ph.D. in Statistics, Rice University (2025 – Present)**
 
-**M.S. in Statistical Science, Duke University (2023 – 2025)**
+**M.S. in Statistical Science, Duke University**
 
 **Economics & Actuarial Science, The University of Texas at Austin**
 
